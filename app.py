@@ -1,1 +1,1 @@
-print("Hello AWS DevOps")
+print("Hello from MAIN")
